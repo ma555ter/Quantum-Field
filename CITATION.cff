@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use Quantum-Field (Staccato !¡ Legato) in your research, please cite it using these metadata."
+title: "Quantum-Field (Staccato !¡ Legato): Octonionic Fano Lattice QFT, Spin(8) Triality & Carlstrom Regularization"
+version: 1.0.0
+doi: 10.5281/zenodo.25024575
+date-released: 2026-12-10
+url: "https://https://github.com"
+repository-code: "https://github.com{repo}"
+license: MIT
+authors:
+  - alias: "ma555ter"
+    name: "Sergey Loginov"
+    orcid: "https://orcid.org/0009-0004-1837-2053"
+keywords:
+  - quantum-field-theory
+  - octonions
+  - fano-plane
+  - spin8-triality
+  - carlstrom-regularization
+  - wheel-algebra
+  - m504-invariant
