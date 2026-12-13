@@ -3,7 +3,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25024575.svg)](https://doi.org/10.5281/zenodo.25024575)
 
 > *«Вселенная не играет в кости. Не её масштаб.»*  
-> *Посвящается памяти моего деда, — механика с абсолютным слухом, который был моим педантичным романтиком, архивом смысла.*
+> *To the memory of my grandpa — a mechanic with absolute pitch, my pedantic romantic, an archive of meaning.*
 
 **Octonionic Fano Lattice QFT, $\text{Spin}(8)$ Triality & Carlstrom $\Omega = 0/0$ Regularization on $M_{504}$ Invariants (`7 : 21 : 24 : 72 : 168 : 504`).**
 
